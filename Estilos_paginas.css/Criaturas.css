@@ -1,0 +1,27 @@
+body {
+  font-family: Georgia, serif;
+  background-color: #1c1917;
+  color: #fef3c7;
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  border: 1px solid #fbbf24;
+  padding: 10px;
+  text-align: center;
+}
+
+article {
+  margin-top: 30px;
+}
+
+article img {
+  width: 300px;
+  border: 3px solid #fbbf24;
+}

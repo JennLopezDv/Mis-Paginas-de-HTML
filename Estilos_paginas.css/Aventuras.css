@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+header{
+    background-image: url("../imagenes/Encabezado.png");
+    background-size: cover;
+    background-repeat: no-repeat; 
+    text-align: center;   
+
+}
+.Letra_encabezado{
+    font-family: "Joti One", serif;
+    font-size: clamp(2.5rem, 6vw, 5.3rem); /* Letra adaptable a cualquier dispositivo */
+    background-color: rgb(146, 90, 75);
+    color:rgb(224, 224, 159);
+    text-align: center;    
+    
+}
+.Letra_encabezado:hover{
+    text-shadow: 5px 5px 10px rgb(16, 1, 1);  
+}
+.Barra_navegacion{
+    background-color: rgb(193, 150, 87);
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: center; 
+    gap: 1rem;
+    padding: 1rem;   
+    
+}
+
+.Barra_navegacion:hover{
+    box-shadow: 0 0 35px rgb(21, 34, 1);
+}
+.Barra_navegacion a{
+    text-decoration: none;
+    font-family: "Joti One", serif;
+    font-size: clamp(1.2rem, 4vw, 2.5rem);         
+    color: black;       
+}
+.Barra_navegacion a:hover{
+    transform: translateY(-5px);
+    text-shadow: 2px 2px 4px rgb(241, 241, 240);   
+}
+.Presentacion{
+    box-shadow:  0 0 10px rgba(22, 0, 0, 0.1);
+    padding: 10px;
+    margin: 5px;
+}
+.Presentacion p{
+    font-family: "Joti One", serif;
+    text-align: center;
+    font-size: 25px;
+}
+.Articulos{        
+    display: flex;  
+    flex-wrap: wrap;  
+    gap: 2rem;
+    justify-content: center; 
+    margin: 2rem;
+}
+.Mision, .Vision {   
+    text-align: center ;
+    /* padding: 5px; */
+    max-width: 400px;
+    border: solid black 2px;
+    font-family: "Joti One", serif;
+    background-color: rgba(227, 236, 187, 0.688);
+}
+
+.Planes{
+    background-color: rgba(245, 248, 211, 0.436);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    padding: 1.5rem;    
+}
+#paracaidismo{
+    text-align: center;    
+}
+#paracaidismo h3{   
+    font-family: "Joti One", serif;
+}
+#paracaidismo img{
+    width: 100%;
+    max-width: 220px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: auto;
+    
+}
+#paracaidismo img:hover{
+    background-color: rgb(134, 136, 3);
+    box-shadow:  0 0 10px rgba(218, 233, 6, 0.899);
+}
+#rafting{
+    text-align: center;
+}
+#rafting h3{
+    font-family: "Joti One", serif;
+}
+#rafting img{
+    width: 100%;
+    max-width: 220px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: auto;
+}
+#rafting img:hover{
+    background-color: rgb(134, 136, 3);
+    box-shadow:  0 0 10px rgba(218, 233, 6, 0.899);
+}
+#wingsuit{
+    text-align: center;
+}
+#wingsuit h3{
+    font-family:"Joti One", serif;
+}
+#wingsuit img{
+    width: 100%;
+    max-width: 220px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: auto;
+}
+#wingsuit img:hover{
+    background-color: rgb(134, 136, 3);
+    box-shadow:  0 0 10px rgba(218, 233, 6, 0.899);
+}
+.Piecitos{
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    text-align: center;
+ 
+}
+.Piecitos a{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem; 
+    color: black;  
+}
+.facebook img{
+    width: 25px;     
+    height: 25px;      
+    border-radius: 100%;
+    object-fit: cover;
+   
+}
+.Instagram img{
+    width: 25px;     
+    height: 25px;      
+    border-radius: 100%;
+    object-fit: cover;
+   
+}
+.Twitter img{
+    width: 25px;     
+    height: 25px;      
+    border-radius: 100%;
+    object-fit: cover;
+  
+}
+@media (max-width: 480px) {
+    header img {
+        width: 120px;
+    }
+
+    .Presentacion p {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #020617;
+  color: #a5f3fc;
+  padding: 30px;
+}
+
+form {
+  background-color: #0f172a;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+}
+
+input, select, textarea, button {
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+}
+
+button {
+  background-color: #06b6d4;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}

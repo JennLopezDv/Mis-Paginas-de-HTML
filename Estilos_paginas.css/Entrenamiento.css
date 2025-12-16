@@ -1,0 +1,27 @@
+body {
+  background-color: #020617;
+  color: #e5e7eb;
+  font-family: monospace;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #ef4444;
+}
+
+table {
+  width: 100%;
+  border: 1px solid #ef4444;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ef4444;
+}
+
+img {
+  width: 150px;
+  margin: 5px;
+  border-radius: 8px;
+}
