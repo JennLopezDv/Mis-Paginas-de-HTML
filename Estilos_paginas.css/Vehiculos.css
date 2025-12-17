@@ -1,26 +1,107 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* LAYOUT GENERAL */
+html, body {
+  height: 100%;
+}
+
 body {
-  font-family: "Segoe UI", sans-serif;
+  font-family: "Noto Sans", sans-serif;
   background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
   color: white;
-  padding: 20px;
+
+  display: grid;
+  grid-template-rows: auto 1fr auto;
 }
 
-article {
-  background-color: rgba(255,255,255,0.1);
-  margin-bottom: 20px;
-  padding: 15px;
+/* HEADER */
+.header {
+  position: relative;
+  text-align: center;
+  padding: 2rem 3rem;
+}
+
+.header h1 {
+  font-family: "Orbitron", sans-serif;
+}
+
+.subtitle {
+  margin-top: 0.5rem;
+  opacity: 0.9;
+}
+
+/* ICONO HOME */
+.home-link {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+}
+
+.home-link img {
+  width: 40px;
+  height: 40px;
+}
+
+/* GRID DE TARJETAS */
+.catalogo {
+  display: grid;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+/* GRID RESPONSIVE */
+@media (min-width: 768px) {
+  .catalogo {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .catalogo {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* TARJETAS */
+.card {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 1.5rem;
   border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
 
-article img {
+.card h2 {
+  font-family: "Orbitron", sans-serif;
+  text-align: center;
+}
+
+.card p {
+  text-align: center;
+  font-weight: bold;
+}
+
+.card ul {
+  padding-left: 1.2rem;
+}
+
+.card img {
   width: 100%;
-  max-width: 400px;
+  max-width: 350px;
+  align-self: center;
+  border-radius: 8px;
 }
 
-a {
-  color: #00e5ff;
-}
-
-ul li {
-  margin-bottom: 5px;
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  opacity: 0.85;
 }

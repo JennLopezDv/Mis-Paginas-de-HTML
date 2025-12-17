@@ -8,10 +8,8 @@ img {
 }
 
 
-header{
-    background-image: url("../imagenes/Encabezado.png");
-    background-size: cover;
-    background-repeat: no-repeat; 
+
+header{    
     text-align: center;   
 
 }

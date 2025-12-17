@@ -1,55 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Directorio de Criaturas Fantásticas</title>
+
+  <!-- Fuente -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
   <link rel="stylesheet" href="../Estilos_paginas.css/Criaturas.css">
-  <!-- <link rel="stylesheet" href="../styless.css"> -->
-  <title>Criaturas</title>
 </head>
+
 <body>
-  <h1>Directorio de Criaturas Fantásticas</h1>
+  <header>
+    <h1>Directorio de Criaturas Fantásticas</h1>
+    <p>Explora criaturas legendarias de todos los reinos.</p>
+    <a href="../Pagina_Principal.html" class="home-link">
+      <img src="../img/devolverse.png" alt="Volver al inicio">
+    </a>
+  </header>
 
-<section>
-  <p>Explora criaturas legendarias de todos los reinos.</p>
-</section>
+  <table>
+    <tr>
+      <th>Nombre</th>
+      <th>Tipo</th>
+      <th>Región</th>
+      <th>Rareza</th>
+    </tr>
+    <tr>
+      <td>Dragón Rojo</td>
+      <td>Reptil</td>
+      <td>Montañas</td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td>Fénix</td>
+      <td>Ave</td>
+      <td>Desiertos</td>
+      <td>Muy alta</td>
+    </tr>
+  </table>
 
-<table border="1">
-  <tr>
-    <th>Nombre</th>
-    <th>Tipo</th>
-    <th>Región</th>
-    <th>Rareza</th>
-  </tr>
-  <tr>
-    <td>Dragón Rojo</td>
-    <td>Reptil</td>
-    <td>Montañas</td>
-    <td>Alta</td>
-  </tr>
-  <tr>
-    <td>Fénix</td>
-    <td>Ave</td>
-    <td>Desiertos</td>
-    <td>Muy alta</td>
-  </tr>
-</table>
+  <section class="cards">
+    <article class="card">
+      <h2>Dragón Rojo</h2>
+      <img src="../img/Dragon.png" alt="Dragón Rojo">
+      <p>El dragón rojo es símbolo de poder y destrucción.</p>
+    </article>
 
-<article>
-  <img src="dragon.jpg" alt="Dragón">
-  <p>El dragón rojo es símbolo de poder y destrucción.</p>
-  <a href="#">Volver arriba</a>
-</article>
-
-<article>
-  <img src="fenix.jpg" alt="Fénix">
-  <p>El fénix renace de sus cenizas.</p>
-  <a href="#">Volver arriba</a>
-</article>
-
-<a href="#">Compendio de criaturas</a>
-  
+    <article class="card">
+      <h2>Fénix</h2>
+      <img src="../img/Fenix.png" alt="Fénix">
+      <p>El fénix renace de sus cenizas.</p>
+    </article>
+  </section>
 </body>
 </html>
-
-

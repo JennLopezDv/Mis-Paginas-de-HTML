@@ -1,0 +1,88 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* LAYOUT GENERAL */
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Noto Sans", sans-serif;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  background-color: #f4f6fb;
+}
+
+/* HEADER */
+.header {
+  background-color: #111c38;
+  color: #e9edf1;
+  text-align: center;
+  padding: 2rem;
+}
+
+.header img {
+  width: 80px;
+  margin-bottom: 1rem;
+}
+
+.Titulo_encabezado {
+  font-family: "BBH Bogle", sans-serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+/* NAV GRID */
+.Barra_navegacion {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* CAJITAS */
+.Barra_navegacion a {
+  background-color: #EDF2FF;
+  padding: 2rem;
+  border-radius: 2rem;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  color: #050a1b;
+
+  box-shadow: 0 5px 10px rgba(0,0,0,0.25);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.Barra_navegacion a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.35);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .Barra_navegacion {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .Barra_navegacion {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* FOOTER */
+.footer {
+  background-color: #1A2540;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
